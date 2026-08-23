@@ -1,0 +1,285 @@
+.maindiv {
+    height: 100%;
+    width: 100%;
+}
+.container-fluid {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+}
+
+.nav-item:hover {
+    text-decoration: underline;
+    color: rgb(97, 216, 97);
+}
+
+.picture {
+    background: url("nextimage.jpg") no-repeat center center / cover;
+    background-blend-mode: normal;
+    width: 100%;
+    min-height: 300px;
+    border: 1px solid green;
+    border-radius: 14px;
+    position: relative;
+}
+
+.hero {
+    overflow: hidden;
+    padding: 40px;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.hero h2,
+.hero p {
+    position: relative;
+    z-index: 1;
+    color: #000;
+}
+
+.picture h2 {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-weight: bold;
+    position:absolute;
+    left:32px;  
+    text-shadow: 1px 1px 3px rgba(254, 246, 255, 0.99);
+
+}
+
+.picture p {
+    color: white;
+    position:absolute;
+    top:190px;
+    text-shadow: 1px 1px 3px rgba(2, 2, 2, 0.8);
+}
+
+.picture h2 section {
+    color: green;
+}
+
+.btn-success {
+    height: 50px;
+    width: 200px;
+    align-self: center;
+    position: absolute;
+    top: 230px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-class-1 {
+    display: flex;
+    justify-content: space-around;
+}
+
+.cards {
+    width: 100%;
+    height: 300px;
+}
+.working{
+    position:relative;
+    height:100%;
+    width:100%;
+}
+
+.cards h2 {
+    font-family: "Fira Sans", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    text-decoration:bold;
+    font-weight:600;
+    position:absolute;
+    top:25px;
+    left:40%;
+    right:40%;
+}
+.image4{
+    display:flex;
+    justify-content:space-evenly;
+    height:75%;
+    width:100%;
+    position:absolute;
+    top:100px;
+}
+
+.img-4-1{
+    flex-direction:column;
+    display:flex;
+    flex-wrap:wrap;
+    flex-wrap:wrap;
+    padding:6px;
+    border-radius:6px;
+    width:30%;
+}
+.img-4-1 h5{
+  font-weight:300px;
+}
+
+.anothercards{
+  height:400px;
+  width:100%;
+  display:flex;
+  flex-direction: column;
+}
+h2{
+  align-self:center;
+  padding-bottom:50px;
+}
+.anothercards1{
+  height:100%;
+  width:100%;
+  display:flex;
+  justify-content:space-around;
+}
+.anothercards1 .card{
+  height:100%;
+  width:200px;
+  display:flex;
+  flex-direction:column;
+  flex-wrap:wrap;
+  box-shadow:2px 2px 5px 5px #f0eeee;
+}
+.card:hover{
+  box-shadow:2px 2px 8px 8px #ddddd6;
+}
+
+.im{
+  height:40%;
+  width:100%;
+  display:flex;
+  justify-content:center;
+}
+.im img{
+  height:100px;
+  width:130px;
+  padding:5px;
+  align-self:center;
+}
+.card-body{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-around;
+  flex-wrap:wrap;
+}
+
+
+/* Footer Styles */
+.footer {
+  margin-top:100px;
+  background-color: #054e33; /* Dark green background */
+  color: #ffffff;
+  padding: 40px 80px 20px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer-col {
+  flex: 1;
+}
+
+.brand-col p {
+  line-height: 1.6;
+  color: #d1e7dd;
+  max-width: 260px;
+  margin-top: 15px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.logo small {
+  font-weight: normal;
+  font-size: 12px;
+  color: #d1e7dd;
+}
+
+.footer-col h3 {
+  font-size: 15px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col a {
+  color: #d1e7dd;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-col a:hover {
+  color: #ffffff;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #d1e7dd;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  font-size: 12px;
+  color: #d1e7dd;
+}
+
+.social-links {
+  display: flex;
+  gap: 10px;
+}
+
+.social-links a {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.social-links a:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}
